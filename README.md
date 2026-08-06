@@ -32,7 +32,6 @@ Cloud platforms engineered as code — modular Terraform, multi-env isolation, p
 - **[multi-envs-azure-infra](https://github.com/zakaria-statistics/multi-envs-azure-infra)** — modular Terraform for multi-environment Azure with remote state and per-env isolation
 - **[azure-proxmox-hybrid](https://github.com/zakaria-statistics/azure-proxmox-hybrid)** — AKS ↔ Proxmox homelab over a Tailscale mesh: hybrid observability without cloud egress bills
 - **[kube-manifests](https://github.com/zakaria-statistics/kube-manifests)** — Kubernetes + Vault lab: AppRole auth, service-account binding, KMS auto-unseal
-- **[proxcenter-ui](https://github.com/zakaria-statistics/proxcenter-ui)** — a vCenter-style web console for managing multiple Proxmox clusters from one pane of glass
 
 ## ⚙️ Automation & Delivery
 
