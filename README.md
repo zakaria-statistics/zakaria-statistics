@@ -2,7 +2,7 @@
 
 **Cloud and DevSecOps Engineer** in Casablanca, Morocco. I work in English and French.
 
-I help take applications from commit to production, with security checks along the way. I’ve worked in DevOps since 2022: first at MTS System, then at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
+I build delivery pipelines with testing and security checks built in. I’ve worked in DevOps since 2022: first at MTS System, then at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
 
 [Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Blog](https://infra-ia.com) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
 
@@ -10,7 +10,7 @@ I help take applications from commit to production, with security checks along t
 
 - [Security checks inside the delivery pipeline](https://zak.infra-ia.com/work/security-pilot): automated checks on a pilot application, and a clear way to decide what each finding means.
 - [Modernising business applications, with tests that guard behaviour](https://zak.infra-ia.com/work/application-modernisation): pipelines, release testing and deployment for a rebuilt legacy application and new ones.
-- [Private Azure access for business applications](https://zak.infra-ia.com/work/azure-foundation): network design and a move to Azure Blob Storage.
+- [Private Azure access for business applications](https://zak.infra-ia.com/work/azure-foundation): a target network design, and a contribution to moving file storage to Azure Blob Storage.
 
 ## How a release moves
 
