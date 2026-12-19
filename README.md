@@ -4,7 +4,7 @@
 
 I help take applications from commit to production, with security checks along the way. I’ve worked in DevOps since 2022: first at MTS System, then at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
 
-[Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
+[Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Blog](https://infra-ia.com) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
 
 ## How a release moves
 
