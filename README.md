@@ -2,7 +2,7 @@
 
 **DevSecOps and Cloud Engineer** in Casablanca, Morocco. I work in English and French.
 
-I help take applications from commit to production, with security checks along the way. I’ve worked at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
+I help take applications from commit to production, with security checks along the way. I’ve worked in DevOps since 2022: first at MTS System, then at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
 
 [Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
 
@@ -15,11 +15,11 @@ flowchart LR
 
 | | At work | Homelab and learning |
 |---|---|---|
-| **Build** | Docker, GitLab CI, GitHub Actions | Jenkins |
+| **Build** | Docker, GitLab CI, GitHub Actions, Jenkins | |
 | **Test** | Automated tests in CI | |
-| **Secure** | Security checks in CI | SonarQube, SpotBugs, Dependency-Check, Gitleaks, OWASP ZAP |
+| **Secure** | Security checks in CI, SonarQube quality gates | SpotBugs, Dependency-Check, Gitleaks, OWASP ZAP |
 | **Accept** | Docker Compose on VMs, release qualification | |
-| **Deploy** | Workloads on a client-run Kubernetes cluster | kubeadm, Helm, Argo CD, Traefik, Terraform, Ansible |
+| **Deploy** | Workloads on a client-run Kubernetes cluster, NGINX, Ansible | kubeadm, Helm, Argo CD, Traefik, Terraform |
 | **Observe** | | Prometheus, Grafana, Loki, Beyla |
 
 ## Code to read first
