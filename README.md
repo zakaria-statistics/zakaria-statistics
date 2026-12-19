@@ -1,10 +1,16 @@
 # Zakaria El Moumnaoui
 
-**DevSecOps and Cloud Engineer** in Casablanca, Morocco. I work in English and French.
+**Cloud and DevSecOps Engineer** in Casablanca, Morocco. I work in English and French.
 
 I help take applications from commit to production, with security checks along the way. I’ve worked in DevOps since 2022: first at MTS System, then at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
 
 [Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Blog](https://infra-ia.com) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
+
+## Work, in three case studies
+
+- [Security checks inside the delivery pipeline](https://zak.infra-ia.com/work/security-pilot): automated checks on a pilot application, and a clear way to decide what each finding means.
+- [Modernising business applications, with tests that guard behaviour](https://zak.infra-ia.com/work/application-modernisation): pipelines, release testing and deployment for a rebuilt legacy application and new ones.
+- [Private Azure access for business applications](https://zak.infra-ia.com/work/azure-foundation): network design and a move to Azure Blob Storage.
 
 ## How a release moves
 
@@ -13,14 +19,14 @@ flowchart LR
     A[Build] --> B[Test] --> C[Secure] --> D[Accept] --> E[Deploy] --> F[Observe]
 ```
 
-| | At work | Homelab and learning |
+| | At work | Homelab |
 |---|---|---|
-| **Build** | Docker, GitLab CI, GitHub Actions, Jenkins | |
-| **Test** | Automated tests in CI | |
-| **Secure** | Security checks in CI, SonarQube quality gates | SpotBugs, Dependency-Check, Gitleaks, OWASP ZAP |
+| **Build** | GitHub Actions, GitLab CI, Docker | |
+| **Test** | Cucumber, REST Assured, Selenium | |
+| **Secure** | CodeQL, SonarQube, Trivy, Gitleaks, OWASP ZAP, DefectDojo | |
 | **Accept** | Docker Compose on VMs, release qualification | |
-| **Deploy** | Workloads on a client-run Kubernetes cluster, NGINX, Ansible | kubeadm, Helm, Argo CD, Traefik, Terraform |
-| **Observe** | | Prometheus, Grafana, Loki, Beyla |
+| **Deploy** | Workloads on a client-run Kubernetes cluster, Docker Compose, Ansible, NGINX | kubeadm, Helm, Argo CD, Traefik, Terraform |
+| **Observe** | Linux, network and SQL Server diagnosis | Prometheus, Grafana, Loki, Beyla |
 
 ## Code to read first
 
