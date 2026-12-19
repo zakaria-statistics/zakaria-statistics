@@ -43,7 +43,7 @@ These are personal and learning projects. Client code stays private.
 
 ## At home
 
-A Proxmox server running a three-node Kubernetes cluster, with Traefik, Argo CD, Vault, Infisical, Prometheus, Grafana and Loki, plus a GPU virtual machine for speech and language models.
+A Proxmox server running a three-node Kubernetes cluster, with Traefik, Argo CD, Infisical, Prometheus, Grafana and Loki, Vault for learning, plus a GPU virtual machine for language models.
 
 ## Learning now
 
