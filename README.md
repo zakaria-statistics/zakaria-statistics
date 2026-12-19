@@ -19,6 +19,8 @@ flowchart LR
     A[Build] --> B[Test] --> C[Secure] --> D[Accept] --> E[Deploy] --> F[Observe]
 ```
 
+A simplified view: some checks repeat, and some run after a staging deployment.
+
 | | At work | Homelab |
 |---|---|---|
 | **Build** | GitHub Actions, GitLab CI, Docker | |
