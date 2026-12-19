@@ -4,7 +4,7 @@
 
 I help take applications from commit to production, with security checks along the way. I’ve worked at We Are Beebay since February 2024, delivering business applications for a large retail client. I’m open to new roles, in Casablanca or remote.
 
-[Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Blog](https://infra-ia.com) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
+[Portfolio](https://zak.infra-ia.com) | [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) | [Email](mailto:zakariaelmoumnaoui96@gmail.com)
 
 ## How a release moves
 
@@ -29,11 +29,11 @@ These are personal and learning projects. Client code stays private.
 | Project | What it shows |
 |---|---|
 | [python-reports](https://github.com/zakaria-statistics/python-reports) | Turns the output of several security scanners into one prioritised list of fixes, using a language model |
-| [azure-policies](https://github.com/zakaria-statistics/azure-policies) | Terraform for Azure: separate dev and prod, remote state, Key Vault secrets, custom policies |
-| [IDP-ecosystem](https://github.com/zakaria-statistics/IDP-ecosystem) | Includes a question-answering app over documents, from its Dockerfile to a gated deploy and a Grafana dashboard |
-| [sre-stack-kube](https://github.com/zakaria-statistics/sre-stack-kube) | A metrics and logs stack in plain Kubernetes manifests |
-| [security-networking](https://github.com/zakaria-statistics/security-networking) | How packets move through iptables and Kubernetes |
-| [docai](https://github.com/zakaria-statistics/docai) | Search, summarise and chat with documents using local models |
+| [azure-policies](https://github.com/zakaria-statistics/azure-policies) | Terraform modules for Azure with separate dev and prod, remote state, Key Vault secrets and custom policies |
+| [ansible-config-project](https://github.com/zakaria-statistics/ansible-config-project) | Builds a Kubernetes cluster from bare machines: system setup, containerd, control plane, then workers |
+| [gitops-vault](https://github.com/zakaria-statistics/gitops-vault) | Argo CD watches this repository and keeps Vault and Kafka in the cluster matching it. A lab, with Vault in dev mode |
+| [security-networking](https://github.com/zakaria-statistics/security-networking) | Labs and notes on how packets move through iptables and Kubernetes, with scripts that compare a machine before and after a change |
+| [docai](https://github.com/zakaria-statistics/docai) | A command-line tool to search, summarise and chat with documents using local models |
 
 ## At home
 
