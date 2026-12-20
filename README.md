@@ -58,17 +58,57 @@ Experiments with local models, RAG, agents and MCP.
 
 ## How it fits together
 
+High-level design for hybrid cloud connectivity. Azure runs workloads, and the homelab keeps the monitoring.
+
 ```mermaid
 flowchart LR
-    G["Git repos"] -- Argo CD --> K
-    subgraph lab ["🏠 Proxmox homelab"]
-        K["Kubernetes (kubeadm)"] --> O["Prometheus · Grafana · Loki"]
-        L["GPU VM: Ollama"]
+    ADM["👤 Admin laptop"]
+    GIT["📦 Git repositories"]
+
+    subgraph AZ ["☁️ Azure"]
+        direction TB
+        POL["🛡️ Azure Policy<br/>tags · regions · VM sizes"]
+        subgraph VNET ["VNet 10.0.0.0/16"]
+            direction TB
+            subgraph AKS ["AKS cluster"]
+                APP["Workloads"] --> ALLOY["Grafana Alloy"]
+                TSA["Tailscale router"]
+            end
+            VGW["VPN gateway<br/>optional"]
+        end
+        POL -.-> VNET
     end
+
+    subgraph LAB ["🏠 Proxmox homelab"]
+        direction TB
+        TSL["Tailscale router"]
+        subgraph K8S ["Kubernetes (kubeadm)"]
+            direction TB
+            PROM["Prometheus"] --> GRAF["Grafana"]
+            ARGO["Argo CD"]
+        end
+        GPU["GPU VM<br/>Ollama"]
+        TSL --> PROM
+    end
+
+    ALLOY -- metrics --> TSA
+    TSA == "🔒 Tailscale, encrypted" ==> TSL
+    VGW -. "IPsec, alternative path" .-> LAB
+    ADM -. "🔒 Tailscale" .-> TSL
+    GIT -- "Terraform" --> AZ
+    GIT -- "GitOps" --> ARGO
 ```
+
+The Terraform for the Azure side is in [azure-homelab-hybrid](https://github.com/zakaria-statistics/azure-homelab-hybrid).
 
 ## 📜 Certifications & reach
 
-Anthropic (Claude API · MCP · Agent Skills · Claude Code) · KodeKloud (Terraform · GitLab CI/CD) · IBM (Docker, Kubernetes & OpenShift, SQL) · Cisco (Networking Essentials · Linux Unhatched)
+![Anthropic: Claude API](https://img.shields.io/badge/Anthropic-Claude%20API-D97757?logo=anthropic&logoColor=white) ![Anthropic: MCP](https://img.shields.io/badge/Anthropic-MCP-D97757?logo=modelcontextprotocol&logoColor=white) ![Anthropic: Agent Skills](https://img.shields.io/badge/Anthropic-Agent%20Skills-D97757?logo=anthropic&logoColor=white) ![Anthropic: Claude Code](https://img.shields.io/badge/Anthropic-Claude%20Code-D97757?logo=claude&logoColor=white)
+
+![KodeKloud: Terraform](https://img.shields.io/badge/KodeKloud-Terraform-844FBA?logo=terraform&logoColor=white) ![KodeKloud: GitLab CI/CD](https://img.shields.io/badge/KodeKloud-GitLab%20CI/CD-FC6D26?logo=gitlab&logoColor=white)
+
+![IBM: Docker](https://img.shields.io/badge/IBM-Docker-2496ED?logo=docker&logoColor=white) ![IBM: Kubernetes & OpenShift](https://img.shields.io/badge/IBM-Kubernetes%20%26%20OpenShift-EE0000?logo=redhatopenshift&logoColor=white) ![IBM: 🗄️ SQL](https://img.shields.io/badge/IBM-%F0%9F%97%84%EF%B8%8F%20SQL-052FAD)
+
+![Cisco: Networking Essentials](https://img.shields.io/badge/Cisco-Networking%20Essentials-1BA0D7?logo=cisco&logoColor=white) ![Cisco: Linux Unhatched](https://img.shields.io/badge/Cisco-Linux%20Unhatched-1BA0D7?logo=linux&logoColor=white)
 
 [Portfolio](https://zak.infra-ia.com) · [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) · zakariaelmoumnaoui96@gmail.com
