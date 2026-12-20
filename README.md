@@ -13,7 +13,7 @@ metadata:
     cloud: azure
     k8s: kubeadm, self-hosted
 spec:
-  experience: in DevOps since 2022
+  experience: software development, then DevOps, since 2022
   principles:
     - Everything as code — infra, policy, pipelines, docs
     - Build once, promote many; gates before environments
