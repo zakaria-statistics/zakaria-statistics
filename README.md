@@ -31,16 +31,18 @@ Labs built as code: modular Terraform, separate environments, policies and remot
 
 - **[multi-envs-azure-infra](https://github.com/zakaria-statistics/multi-envs-azure-infra)** — Terraform network and compute modules for Azure, with separate dev and prod settings
 - **[azure-policies](https://github.com/zakaria-statistics/azure-policies)** — Terraform modules for Azure with remote state, Key Vault secrets and custom policies
+- **[azure-homelab-hybrid](https://github.com/zakaria-statistics/azure-homelab-hybrid)** — Terraform for an Azure Kubernetes cluster that sends its metrics to my homelab over a private network
 - **[security-networking](https://github.com/zakaria-statistics/security-networking)** — labs on how packets move through iptables and Kubernetes
 
 ## ⚙️ Automation & Delivery
 
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white) ![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-FFEC6E?logo=vault&logoColor=black)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white) ![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-FFEC6E?logo=vault&logoColor=black)
 
 Delivery pipelines with tests and security checks (SAST · SCA · DAST · secrets), and GitOps in the homelab.
 
 - **[python-reports](https://github.com/zakaria-statistics/python-reports)** — turns the output of several security scanners into one prioritised list of fixes, using a language model
-- **[gitlab-cicd-workflow](https://github.com/zakaria-statistics/gitlab-cicd-workflow)** — branching strategy, release process and CI/CD workflow docs for multi-stack teams
+- **[vault-dynamic-credentials](https://github.com/zakaria-statistics/vault-dynamic-credentials)** — Vault gives each Kubernetes workload a database password that expires after a few hours
+- **[e-bank-microservices-refactor](https://github.com/zakaria-statistics/e-bank-microservices-refactor)** — Spring Boot microservices with a Jenkins pipeline that builds images and deploys to Kubernetes
 - **[gitops-vault](https://github.com/zakaria-statistics/gitops-vault)** — Argo CD keeps Vault and Kafka matching this repository. A lab, with Vault in dev mode
 - **[ansible-config-project](https://github.com/zakaria-statistics/ansible-config-project)** — builds a Kubernetes cluster from bare machines with Ansible
 
