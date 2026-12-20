@@ -1,7 +1,7 @@
 <h1 align="center">Zakaria El Moumnaoui</h1>
 
-<p align="center"><b>Senior Cloud DevOps Engineer</b> — Infrastructure · Automation · AI Platforms</p>
-<p align="center">📍 Casablanca, Morocco · 🎓 MSc Big Data & Cloud Computing · FR / EN</p>
+<p align="center"><b>Cloud and DevSecOps Engineer</b> — Infrastructure · Automation · AI Platforms</p>
+<p align="center">📍 Casablanca, Morocco · 🎓 Master’s in Big Data & Cloud Computing · FR / EN</p>
 
 ```yaml
 # kubectl describe engineer zakaria
@@ -10,68 +10,63 @@ kind: Engineer
 metadata:
   name: zakaria-el-moumnaoui
   labels:
-    cloud: azure | aws | hybrid
-    k8s: aks | eks | bare-metal
+    cloud: azure
+    k8s: kubeadm, self-hosted
 spec:
-  experience: 5+ years
+  experience: in DevOps since 2022
   principles:
     - Everything as code — infra, policy, pipelines, docs
     - Build once, promote many; gates before environments
     - If it isn't monitored, it isn't in production
 status:
-  currently: LLMOps — agents, MCP, self-hosted inference on K8s
-  homelab: Proxmox cluster wired to Azure over a Tailscale mesh
+  learning: container security, AZ-104, CKA
+  homelab: Kubernetes on Proxmox, plus a GPU VM for local models
 ```
 
 ## 🏗️ Infrastructure
 
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
 
-Cloud platforms engineered as code — modular Terraform, multi-env isolation, policy guardrails, remote state.
+Labs built as code: modular Terraform, separate environments, policies and remote state.
 
-- **[multi-envs-azure-infra](https://github.com/zakaria-statistics/multi-envs-azure-infra)** — modular Terraform for multi-environment Azure with remote state and per-env isolation
-- **[azure-proxmox-hybrid](https://github.com/zakaria-statistics/azure-proxmox-hybrid)** — AKS ↔ Proxmox homelab over a Tailscale mesh: hybrid observability without cloud egress bills
-- **[kube-manifests](https://github.com/zakaria-statistics/kube-manifests)** — Kubernetes + Vault lab: AppRole auth, service-account binding, KMS auto-unseal
+- **[multi-envs-azure-infra](https://github.com/zakaria-statistics/multi-envs-azure-infra)** — Terraform network and compute modules for Azure, with separate dev and prod settings
+- **[azure-policies](https://github.com/zakaria-statistics/azure-policies)** — Terraform modules for Azure with remote state, Key Vault secrets and custom policies
+- **[security-networking](https://github.com/zakaria-statistics/security-networking)** — labs on how packets move through iptables and Kubernetes
 
 ## ⚙️ Automation & Delivery
 
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white) ![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-FFEC6E?logo=vault&logoColor=black)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white) ![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white) ![Vault](https://img.shields.io/badge/Vault-FFEC6E?logo=vault&logoColor=black)
 
-CI/CD delivery chains with security gates (SAST · SCA · DAST · secrets), GitOps promotion, dynamic secrets.
+Delivery pipelines with tests and security checks (SAST · SCA · DAST · secrets), and GitOps in the homelab.
 
-- **[python-reports](https://github.com/zakaria-statistics/python-reports)** — LLM-assisted CI security reporter: SonarQube, SpotBugs, Dependency-Check & Gitleaks noise → one prioritized remediation report
+- **[python-reports](https://github.com/zakaria-statistics/python-reports)** — turns the output of several security scanners into one prioritised list of fixes, using a language model
 - **[gitlab-cicd-workflow](https://github.com/zakaria-statistics/gitlab-cicd-workflow)** — branching strategy, release process and CI/CD workflow docs for multi-stack teams
-- **[gitops-production-end-to-end](https://github.com/zakaria-statistics/gitops-production-end-to-end)** — pull-based delivery with ArgoCD, from commit to production
-- **[idempotent-infra](https://github.com/zakaria-statistics/idempotent-infra)** — Ansible patterns for configuration that converges instead of drifts
+- **[gitops-vault](https://github.com/zakaria-statistics/gitops-vault)** — Argo CD keeps Vault and Kafka matching this repository. A lab, with Vault in dev mode
+- **[ansible-config-project](https://github.com/zakaria-statistics/ansible-config-project)** — builds a Kubernetes cluster from bare machines with Ansible
 
-## 🧠 AI / LLMOps
+## 🧠 AI
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![NVIDIA](https://img.shields.io/badge/NVIDIA%20GPU-76B900?logo=nvidia&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-Self-hosted AI platforms: GPU infrastructure as code, local inference, RAG systems, agents & MCP.
+Experiments with local models, RAG, agents and MCP.
 
-- **[docai](https://github.com/zakaria-statistics/docai)** — document-processing CLI with RAG, chat and summarization — LangChain, ChromaDB, Ollama, fully local
-- **[rag-architecture](https://github.com/zakaria-statistics/rag-architecture)** — RAG broken down from first principles to production patterns, as runnable modules
-- **[llm-terra-azure](https://github.com/zakaria-statistics/llm-terra-azure)** / **[llm-terra-aws](https://github.com/zakaria-statistics/llm-terra-aws)** — GPU inference nodes as code: NVIDIA stack via cloud-init on Azure NC / AWS G, spot-friendly
+- **[docai](https://github.com/zakaria-statistics/docai)** — command-line tool to search, summarise and chat with documents, using LangChain, ChromaDB and Ollama
+- **[rag-architecture](https://github.com/zakaria-statistics/rag-architecture)** — RAG broken down from first principles, as small runnable modules
+- **[llm-terra-azure](https://github.com/zakaria-statistics/llm-terra-azure)** / **[llm-terra-aws](https://github.com/zakaria-statistics/llm-terra-aws)** — Terraform for a VM that runs Open WebUI with Ollama, with an optional GPU on Azure
 
 ## How it fits together
 
 ```mermaid
 flowchart LR
-    G["Git (IaC + GitOps repos)"] -- ArgoCD --> K
-    subgraph cloud ["☁️ Azure / AWS"]
-        K["AKS / EKS"] --> GPUs["GPU node pools"]
-    end
+    G["Git repos"] -- Argo CD --> K
     subgraph lab ["🏠 Proxmox homelab"]
-        O["Prometheus · Grafana · Loki"]
-        L["Ollama · RAG"]
+        K["Kubernetes (kubeadm)"] --> O["Prometheus · Grafana · Loki"]
+        L["GPU VM: Ollama"]
     end
-    K -- "Grafana Alloy" --> O
-    cloud <--> |"Tailscale mesh"| lab
 ```
 
 ## 📜 Certifications & reach
 
-Anthropic (Claude API · MCP · Agent Skills · Claude Code) · IBM (Docker, Kubernetes & OpenShift) · AWS Fundamentals
+Anthropic (Claude API · MCP · Agent Skills · Claude Code) · KodeKloud (Terraform · GitLab CI/CD) · IBM (Docker, Kubernetes & OpenShift, SQL) · Cisco (Networking Essentials · Linux Unhatched)
 
-[LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) · zakariaelmoumnaoui96@gmail.com
+[Portfolio](https://zak.infra-ia.com) · [LinkedIn](https://www.linkedin.com/in/zakariaelmoumnaoui/) · zakariaelmoumnaoui96@gmail.com
